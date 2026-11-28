@@ -5,9 +5,9 @@
       pkgs.numworks-udev-rules
     ];
 
-    clamav = {
-      daemon.enable = true;
-      updater.enable = true;
-    };
+    #clamav = {
+    #  daemon.enable = true;
+    #  updater.enable = true;
+    #};
   };
 }
