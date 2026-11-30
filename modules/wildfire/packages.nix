@@ -3,6 +3,10 @@
   environment.systemPackages = with pkgs; [
     adwaita-icon-theme
     age
+    # SOME FUCKING DEVICE KEEPS
+    # TAKING MY SERVERS IP & SERVER GOES DOWN
+    # CAN'T FIX IT CUS I DON't OWN MY ROUTER. >:(
+    arp-scan
     bat-extras.batman
     brightnessctl
     btop
@@ -49,6 +53,7 @@
     vim
     vvvvvv
     wget
+    wine
     wl-clipboard
     xonotic
     yt-dlp
