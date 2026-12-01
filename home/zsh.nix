@@ -33,21 +33,18 @@
     };
 
     shellAliases = {
-      ls = "eza --icons always --total-size -lh";
       cat = "bat";
-      lg = "lazygit";
-      man = "batman";
       ff = "clear";
-      v = "nvim";
-      vnix = "nvim /etc/nixos";
-      no = "yes n";
       grabs = "grim -g $(slurp)";
-      # No fastfetch needed because clear alias already has && fastfetch
+      lg = "lazygit";
+      ls = "eza --icons always --total-size -lh";
+      man = "batman";
+      no = "yes n";
+      emacs = "emacs -nw";
       c = "clear";
       clear = "clear && fastfetch";
       tree = "eza -T --icons always";
       restarte = "systemctl --user restart emacs";
-      cursor = "echo -ne '\e[6 q'";
     };
 
     initContent = ''
@@ -85,11 +82,6 @@
       # Add devenv
       eval "$(devenv hook zsh)"
 
-      nvim() {
-        command nvim "$@"
-        echo -ne "\e[6 q"
-      }
-
       _splatoon_venv() {
         local venv="$HOME/splatoon/splatoon"
         if [[ "$PWD" == "$HOME/splatoon" || "$PWD" == "$HOME/splatoon/"* ]]; then
@@ -100,24 +92,34 @@
           deactivate
         fi
       }
-        
+
       autoload -U add-zsh-hook
       add-zsh-hook chpwd _splatoon_venv
       _splatoon_venv   # also run once at shell startup
 
       docker() {
-          case "$1" in
-              clean)
-                  command docker system prune -af
-                  ;;
-              *)
-                  command docker "$@"
-                  ;;
-          esac
+        case "$1" in
+          clean)
+            command docker system prune -af
+            ;;
+           *)
+            command docker "$@"
+            ;;
+        esac
       }
 
       gtoken() {
-        cat "''${1:-config}.txt" | grep "gtoken" | cut -d'"' -f4 | xclip -selection clipboard               
+        cat "''${1:-$HOME/splatoon/splatnet3-token-util/config}.txt" | grep "gtoken" | cut -d'"' -f4 | xclip -selection clipboard               
+      }
+
+      xclip() {
+        if [[ -z $1 ]]; then
+          command xclip -selection clipboard
+        elif [[ $1 == help ]]; then
+          echo "USAGE: xclip [SELECTION]"
+        else
+          command xclip -selection "$1"
+        fi
       }
 
       alias cursor='echo -ne "\e[6 q"'
