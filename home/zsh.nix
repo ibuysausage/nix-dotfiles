@@ -39,7 +39,9 @@
       ls = "eza --icons always --total-size -lh";
       man = "batman";
       no = "yes n";
-      emacs = "emacs -nw";
+      # running emacs in term gives term emacs
+      # DMENU uses the actuall binary
+      emacs = "emacsclient -a 'emacs'";
       c = "clear";
       clear = "clear && fastfetch";
       tree = "eza -T --icons always";
