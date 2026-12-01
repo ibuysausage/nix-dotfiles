@@ -35,7 +35,6 @@
     shellAliases = {
       cat = "bat";
       ff = "clear";
-      grabs = "grim -g $(slurp)";
       lg = "lazygit";
       ls = "eza --icons always --total-size -lh";
       man = "batman";
