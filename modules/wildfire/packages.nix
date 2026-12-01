@@ -14,7 +14,6 @@
     candy-icons
     curl
     deadnix
-    devenv
     eza
     fd
     ffmpeg

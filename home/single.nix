@@ -1,9 +1,12 @@
 _: {
   programs = {
     btop.enable = true;
-    fzf.enable = true;
     lazygit.enable = true;
     bat.enable = true;
+    fzf.enable = true;
+    fzf.enableZshIntegration = true;
+    devenv.enable = true;
+    devenv.enableZshIntegration = true;
   };
 
   dconf.enable = true;

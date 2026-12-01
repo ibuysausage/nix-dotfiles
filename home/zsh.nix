@@ -53,13 +53,10 @@
       unsetopt BANG_HIST
       export PATH="$PATH:/run/current-system/bin"
 
-      export PATH="$PATH:/home/byte/.cargo/bin"
+      export PATH="$PATH:$HOME/.cargo/bin"
       zstyle ':completion:*' format $'\e[2;37mCompleting %d\e[m'
       setopt NO_CASE_GLOB
       zstyle ':completion:*' matcher-list 'm:{[:lower:]}={[:upper:]}' 'r:|[._-]=* r:|=*' 'l:|=* r:|=*'
-
-      # Fzf history search
-      source <(fzf --zsh)
 
       vterm_printf() {
           if [ -n "$TMUX" ] \
@@ -76,9 +73,6 @@
       }
 
       fastfetch
-
-      # Add devenv
-      eval "$(devenv hook zsh)"
 
       _splatoon_venv() {
         local venv="$HOME/splatoon/splatoon"
@@ -118,6 +112,10 @@
         else
           command xclip -selection "$1"
         fi
+      }
+
+      usage() {
+        history | awk '{CMD[$2]++;count++;}END { for (a in CMD)print CMD[a] " " CMD[a]/count*100 "% " a;}' | grep -v "./" | column -c3 -s " " -t | sort -nr | nl |  head -n10
       }
 
       alias cursor='echo -ne "\e[6 q"'
