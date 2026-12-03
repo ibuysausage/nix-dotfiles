@@ -1,5 +1,6 @@
 {...}: {
   imports = [
+    ../../home/anki.nix
     ../../home/cava.nix
     ../../home/chromium.nix
     ../../home/emacs.nix
