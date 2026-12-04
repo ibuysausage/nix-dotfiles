@@ -3,6 +3,8 @@
     ../../home/anki.nix
     ../../home/cava.nix
     ../../home/chromium.nix
+    # Needed for Emacs to have nix shell stuff for raylib
+    ../../home/direnv.nix
     ../../home/emacs.nix
     ../../home/fastfetch.nix
     ../../home/flameshot.nix
