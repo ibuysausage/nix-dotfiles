@@ -6,6 +6,7 @@
       settings = {
         "toolkit.legacyUserProfileCustomizations.stylesheets" = true;
         "signon.rememberSignons" = true;
+        "privacy.clearOnShutdown_v2.browsingHistoryAndDownloads" = true;
       };
 
       userChrome = ''
@@ -14,7 +15,7 @@
       extensions = {
         force = true;
         packages = with pkgs.nur.repos.rycee.firefox-addons; [
-          # ublock-origin
+          ublock-origin
           darkreader
           sidebery
         ];

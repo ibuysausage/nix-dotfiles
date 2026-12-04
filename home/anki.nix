@@ -1,5 +1,5 @@
 {pkgs, ...}: {
-  anki = {
+  programs.anki = {
     enable = true;
     theme = "dark";
     addons = [

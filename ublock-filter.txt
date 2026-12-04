@@ -1,0 +1,16 @@
+! Oct 18, 2026 https://www.youtube.com
+www.youtube.com##.ytd-structured-description-content-renderer.style-scope > .ytd-expandable-metadata-renderer.style-scope
+www.youtube.com##.ytVideoDescriptionYouchatSectionViewModelHost
+
+! Oct 25, 2026 https://www.youtube.com
+www.youtube.com##.ytd-rich-section-renderer.style-scope > .ytd-rich-shelf-renderer.style-scope
+
+! Nov 1, 2026 https://www.reddit.com
+www.reddit.com##.search-answers-streaming-preview-text.nd\:hidden
+
+! Nov 3, 2026 https://duckduckgo.com
+duckduckgo.com##.m94aMCA3hTXDNQYZ_qAz
+duckduckgo.com##button.inline-ai-search-box-module-scss-module__eJ3y5G__chip.search-toggle-box-module-scss-module__ul1rLa__chip:nth-of-type(2)
+
+! Nov 24, 2026 https://www.w3schools.com
+||www.w3schools.com/images/img_bw_fullaccess_poster_*$image

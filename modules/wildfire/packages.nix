@@ -3,6 +3,7 @@
   environment.systemPackages = with pkgs; [
     adwaita-icon-theme
     age
+    imagemagick
     # SOME FUCKING DEVICE KEEPS
     # TAKING MY SERVERS IP & SERVER GOES DOWN
     # CAN'T FIX IT CUS I DON't OWN MY ROUTER. >:(
