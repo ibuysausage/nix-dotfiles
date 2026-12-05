@@ -103,7 +103,7 @@
       }
 
       gtoken() {
-        cat "''${1:-$HOME/splatoon/splatnet3-token-util/config}.txt" | grep "gtoken" | cut -d'"' -f4 | xclip -selection clipboard               
+        cat "''${1:-$HOME/splatoon/splatnet3-token-util/config}.txt" | grep "gtoken" | cut -d'"' -f4 | xclip clipboard               
       }
 
       xclip() {
