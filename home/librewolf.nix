@@ -18,6 +18,7 @@
           ublock-origin
           darkreader
           sidebery
+          stylus
         ];
       };
     };
