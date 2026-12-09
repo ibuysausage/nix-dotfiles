@@ -1,4 +1,9 @@
 {pkgs, ...}: {
+  programs.obs-studio = {
+    enable = true;
+    enableVirtualCamera = true;
+  };
+
   # numworks calculator
   services = {
     udev.packages = [

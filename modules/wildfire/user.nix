@@ -16,6 +16,7 @@
         "networkmgr"
         "docker"
         "input"
+        "video"
       ];
     };
   };
