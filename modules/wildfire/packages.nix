@@ -7,6 +7,8 @@
     # SOME FUCKING DEVICE KEEPS
     # TAKING MY SERVERS IP & SERVER GOES DOWN
     # CAN'T FIX IT CUS I DON't OWN MY ROUTER. >:(
+    # I fixed it with static ip on that device
+    # still good for backup though
     arp-scan
     bat-extras.batman
     brightnessctl
@@ -30,17 +32,14 @@
     keepassxc
     lazygit
     libnotify
-    marktext
     nix-prefetch
     nix-prefetch-git
     nix-update
     nixfmt
     nodejs
-    obs-studio
     oh-my-posh
     p7zip
     papirus-icon-theme
-    pkgit
     quickshell
     ripgrep
     sameboy
@@ -54,7 +53,6 @@
     vvvvvv
     wget
     wine
-    wl-clipboard
     xonotic
     yt-dlp
     kdePackages.dolphin
@@ -78,7 +76,6 @@
     statix
     # Emacs vterm
     cmake
-    raylib
     libtool
     libvterm
   ];
