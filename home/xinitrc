@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-xwallpaper --zoom ~/Pictures/Wallpapers/catppuccin/giant-cat.jpg
+xwallpaper --zoom ~/Pictures/Wallpapers/catppuccin/awesome.png
 
 slstatus &
 flameshot &
