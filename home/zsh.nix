@@ -103,18 +103,18 @@
       }
 
       gtoken() {
-        cat "''${1:-$HOME/splatoon/splatnet3-token-util/config}.txt" | grep "gtoken" | cut -d'"' -f4 | xclip clipboard               
+        cat "''${1:-$HOME/splatoon/splatnet3-token-util/config}.txt" | grep "gtoken" | cut -d'"' -f4 | xclip -selection clipboard               
       }
 
-      xclip() {
-        if [[ -z $1 ]]; then
-          command xclip -selection clipboard
-        elif [[ $1 == help ]]; then
-          echo "USAGE: xclip [SELECTION]"
-        else
-          command xclip -selection "$1"
-        fi
-      }
+      # xclip() {
+      #   if [[ -z $1 ]]; then
+      #     command xclip -selection clipboard
+      #   elif [[ $1 == help ]]; then
+      #     echo "USAGE: xclip [SELECTION]"
+      #   else
+      #     command xclip -selection "$1"
+      #   fi
+      # }
 
       usage() {
         history | awk '{CMD[$2]++;count++;}END { for (a in CMD)print CMD[a] " " CMD[a]/count*100 "% " a;}' | grep -v "./" | column -c3 -s " " -t | sort -nr | nl |  head -n10
