@@ -9,6 +9,8 @@ _: {
     devenv.enableZshIntegration = true;
   };
 
+  services.flameshot.enable = true;
+
   dconf.enable = true;
   gtk.enable = true;
   qt.enable = true;

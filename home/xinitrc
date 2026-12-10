@@ -2,5 +2,6 @@
 xwallpaper --zoom ~/Pictures/Wallpapers/catppuccin/giant-cat.jpg
 
 slstatus &
+flameshot &
 picom -b
 exec dwm
