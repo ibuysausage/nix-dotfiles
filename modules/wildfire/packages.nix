@@ -53,7 +53,10 @@
     tuxedo
     unzip
     vim
-    vvvvvv
+    # currently broken
+    # BROW HY IS EVERYTHING ALESY BROKEN
+    # JUST LET ME HAVE MY MAN PAGES.
+    # vvvvvv
     wget
     wine
     xonotic
