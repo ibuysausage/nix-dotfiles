@@ -1,6 +1,7 @@
 {pkgs, ...}: {
   programs.anki = {
-    enable = true;
+    # enable = true;
+    enable = false;
     theme = "dark";
     addons = [
       (pkgs.ankiAddons.recolor.withConfig {
