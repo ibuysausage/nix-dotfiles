@@ -21,6 +21,7 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-26.05";
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -68,6 +69,7 @@
     grub2-themes,
     home-manager,
     nixpkgs,
+    nixpkgs-stable,
     nixvim,
     nur,
     sops-nix,
@@ -77,11 +79,15 @@
     nixosConfigurations = {
       wildfire = let
         username = "byte";
+        system = "x86_64-linux";
+        pkgsStable = import nixpkgs-stable {
+          inherit system;
+          config.allowUnfree = true;
+        };
         specialArgs = {inherit username inputs;};
       in
         nixpkgs.lib.nixosSystem {
-          inherit specialArgs;
-          system = "x86_64-linux";
+          inherit specialArgs system;
           modules = [
             ./hosts/wildfire/default.nix
             home-manager.nixosModules.home-manager
@@ -94,6 +100,14 @@
             {
               nixpkgs.overlays = [
                 fenix.overlays.default
+                (final: prev: {
+                  iosevka = pkgsStable.iosevka;
+                  nerd-fonts =
+                    prev.nerd-fonts
+                    // {
+                      iosevka = pkgsStable.nerd-fonts.iosevka;
+                    };
+                })
               ];
             }
             {
