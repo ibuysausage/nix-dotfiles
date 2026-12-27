@@ -14,3 +14,6 @@ duckduckgo.com##button.inline-ai-search-box-module-scss-module__eJ3y5G__chip.sea
 
 ! Nov 24, 2026 https://www.w3schools.com
 ||www.w3schools.com/images/img_bw_fullaccess_poster_*$image
+
+! Dec 26, 2026 https://stackoverflow.com
+||accounts.google.com/gsi/iframe/select?client_id=717762328687-iludtf96g1hinl76e4lc1b9a82g457nn.apps.googleusercontent.com&auto_select=false&ux_mode=popup&ui_mode=card&as=QXuBKEc4A1_uvACd0B_bHdfrEhW6NJTxDR7CXEey-wM&bs=Ff9dmQUNsH0H0IBZD8udiyN%2FDG81wvtML9Sv3sk5wNI&is_itp=true&channel_id=bf4880ab68234baf63a5956db684251afcdcd32d91411a8d479925f463cf04e5&origin=https%3A%2F%2Fstackoverflow.com$subdocument

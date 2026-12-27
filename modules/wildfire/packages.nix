@@ -32,6 +32,9 @@
     keepassxc
     lazygit
     libnotify
+    # Some man pages I needed for C/C++ were not found.
+    # strtol...
+    man-pages
     nix-prefetch
     nix-prefetch-git
     nix-update
