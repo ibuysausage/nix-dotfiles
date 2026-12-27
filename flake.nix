@@ -57,9 +57,6 @@
       url = "github:ibuysausage/neovim-nightly-overlay";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    spicetify-nix = {
-      url = "github:Gerg-L/spicetify-nix";
-    };
     cros-keyboard-map.url = "github:ibuysausage/cros-keyboard-map";
     self.submodules = true;
   };
@@ -74,7 +71,6 @@
     nixvim,
     nur,
     sops-nix,
-    spicetify-nix,
     stylix,
     ...
   } @ inputs: {
@@ -94,7 +90,6 @@
             nixvim.nixosModules.nixvim
             nur.modules.nixos.default
             sops-nix.nixosModules.sops
-            spicetify-nix.nixosModules.spicetify
             stylix.nixosModules.stylix
             {
               nixpkgs.overlays = [
@@ -131,7 +126,6 @@
             grub2-themes.nixosModules.default
             nur.modules.nixos.default
             sops-nix.nixosModules.sops
-            spicetify-nix.nixosModules.spicetify
             stylix.nixosModules.stylix
             ./hosts/server01/default.nix
             {

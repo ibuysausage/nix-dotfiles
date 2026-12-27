@@ -8,7 +8,6 @@
     ../../modules/wildfire/packages.nix
     ../../modules/wildfire/services.nix
     ../../modules/wildfire/sops.nix
-    ../../modules/wildfire/spicetify.nix
     ../../modules/wildfire/splatoon.nix
     ../../modules/wildfire/stylix.nix
     ../../modules/wildfire/system.nix
