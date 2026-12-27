@@ -5,8 +5,8 @@ _: {
     bat.enable = true;
     fzf.enable = true;
     fzf.enableZshIntegration = true;
-    devenv.enable = true;
-    devenv.enableZshIntegration = true;
+    # devenv.enable = true;
+    # devenv.enableZshIntegration = true;
   };
 
   services.flameshot.enable = true;
