@@ -4,11 +4,6 @@
     adwaita-icon-theme
     age
     imagemagick
-    # SOME FUCKING DEVICE KEEPS
-    # TAKING MY SERVERS IP & SERVER GOES DOWN
-    # CAN'T FIX IT CUS I DON't OWN MY ROUTER. >:(
-    # I fixed it with static ip on that device
-    # still good for backup though
     arp-scan
     bat-extras.batman
     brightnessctl
@@ -21,7 +16,7 @@
     fd
     ffmpeg
     file
-    frogatto
+    # frogatto
     fzf
     gh
     gimp
@@ -33,8 +28,6 @@
     keepassxc
     lazygit
     libnotify
-    # Some man pages I needed for C/C++ were not found.
-    # strtol...
     man-pages
     nix-prefetch
     nix-prefetch-git
@@ -54,10 +47,7 @@
     tuxedo
     unzip
     vim
-    # currently broken
-    # BROW HY IS EVERYTHING ALESY BROKEN
-    # JUST LET ME HAVE MY MAN PAGES.
-    # vvvvvv
+    vvvvvv
     wget
     wine
     xonotic
