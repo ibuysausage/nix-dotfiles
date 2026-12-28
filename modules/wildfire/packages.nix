@@ -3,11 +3,11 @@
   environment.systemPackages = with pkgs; [
     adwaita-icon-theme
     age
-    imagemagick
     arp-scan
     bat-extras.batman
     brightnessctl
     btop
+    bugdom
     cachix
     candy-icons
     curl
@@ -20,6 +20,7 @@
     fzf
     gh
     gimp
+    imagemagick
     immich-cli
     iw
     jellyfin-desktop
