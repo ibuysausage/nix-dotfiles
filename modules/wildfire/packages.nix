@@ -21,6 +21,7 @@
     fd
     ffmpeg
     file
+    frogatto
     fzf
     gh
     gimp
