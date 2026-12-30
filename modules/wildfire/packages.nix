@@ -59,8 +59,9 @@
     fenix.complete.toolchain
     # Nur pkgs
     nur.repos.ibuysausage.crdl
-    nur.repos.ibuysausage.waifufetch
     nur.repos.ibuysausage.nix-reaper
+    nur.repos.ibuysausage.snix
+    nur.repos.ibuysausage.waifufetch
     # Language servers
     # C/C++
     gcc
