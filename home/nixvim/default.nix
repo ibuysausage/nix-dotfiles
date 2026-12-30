@@ -1,12 +1,6 @@
-{
-  pkgs,
-  inputs,
-  ...
-}: {
+{pkgs, ...}: {
   programs.nixvim = {
     enable = true;
-    nixpkgs.source = inputs.nixpkgs;
-    package = inputs.neovim-nightly-overlay.packages.${pkgs.stdenv.hostPlatform.system}.default;
     imports = [
       ./auto_cmds.nix
     ];
