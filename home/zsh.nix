@@ -77,7 +77,7 @@
       fastfetch
 
       _splatoon_venv() {
-        local venv="$HOME/splatoon/splatoon"
+        local venv="$HOME/splatoon/.venv"
         if [[ "$PWD" == "$HOME/splatoon" || "$PWD" == "$HOME/splatoon/"* ]]; then
           # inside ~/splatoon or any subdir: make sure our venv is active
           [[ "$VIRTUAL_ENV" != "$venv" ]] && source "$venv/bin/activate"
