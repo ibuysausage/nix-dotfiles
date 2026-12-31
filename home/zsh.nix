@@ -55,6 +55,8 @@
       unsetopt BANG_HIST
       export PATH="$PATH:/run/current-system/bin"
 
+      export NIX_DIR=/etc/nixos
+
       export PATH="$PATH:$HOME/.cargo/bin"
       zstyle ':completion:*' format $'\e[2;37mCompleting %d\e[m'
       setopt NO_CASE_GLOB
